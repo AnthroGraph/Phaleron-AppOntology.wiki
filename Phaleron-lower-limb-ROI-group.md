@@ -69,3 +69,4 @@
 | 200002 | http://w3id.org/rdfbones/ext/phaleron-si/EntireRightPhalanx | Entire right phalanx |
 | 210100 | http://w3id.org/rdfbones/core#EntireBoneOrgan_fma75828 | Entire proximal phalanx of toe
 | 210200 | http://w3id.org/rdfbones/core#EntireBoneOrgan_fma75829 | Entire middle phalanx of toe |
+| 210300 | http://w3id.org/rdfbones/core#EntireBoneOrgan_fma75830 | Entire distal phalanx of toe |
