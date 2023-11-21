@@ -67,6 +67,12 @@
 | 200000 | http://w3id.org/rdfbones/core#EntireBoneOrgan_fma321924 | Entire phalanx |
 | 200001 | http://w3id.org/rdfbones/ext/phaleron-si/EntireLeftPhalanx | Entire left phalanx |
 | 200002 | http://w3id.org/rdfbones/ext/phaleron-si/EntireRightPhalanx | Entire right phalanx |
-| 210100 | http://w3id.org/rdfbones/core#EntireBoneOrgan_fma75828 | Entire proximal phalanx of toe
+| 210100 | http://w3id.org/rdfbones/core#EntireBoneOrgan_fma75828 | Entire proximal phalanx of toe |
+| *210101 | http://w3id.org/rdfbones/ext/phaleron-si/EntireLeftProximalPhalanxOfToe | Entire left proximal phalanx of toe |
+| *210102 | http://w3id.org/rdfbones/ext/phaleron-si/EntireRightProximalPhalanxOfToe | Entire right proximal phalanx of toe |
 | 210200 | http://w3id.org/rdfbones/core#EntireBoneOrgan_fma75829 | Entire middle phalanx of toe |
+| *210201 | http://w3id.org/rdfbones/ext/phaleron-si/EntireLeftMiddlePhalanxOfToe | Entire left middle phalanx of toe |
+| *210202 | http://w3id.org/rdfbones/ext/phaleron-si/EntireRightMiddlePhalanxOfToe | Entire right middle phalanx of toe |
 | 210300 | http://w3id.org/rdfbones/core#EntireBoneOrgan_fma75830 | Entire distal phalanx of toe |
+| *210301 | http://w3id.org/rdfbones/ext/phaleron-si/EntireLeftDistalPhalanxOfToe | Entire left distal phalanx of toe |
+| *210302 | http://w3id.org/rdfbones/ext/phaleron-si/EntireRightDistalPhalanxOfToe | Entire right distal phalanx of toe |
