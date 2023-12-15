@@ -76,3 +76,6 @@
 | 210300 | http://w3id.org/rdfbones/core#EntireBoneOrgan_fma75830 | Entire distal phalanx of toe |
 | +210301 | http://w3id.org/rdfbones/ext/phaleron-si/EntireLeftDistalPhalanxOfToe | Entire left distal phalanx of toe |
 | +210302 | http://w3id.org/rdfbones/ext/phaleron-si/EntireRightDistalPhalanxOfToe | Entire right distal phalanx of toe |
+| 210400 | http://w3id.org/rdfbones/core#EntireBoneOrgan_fma45096 | Entire sesamoid bone of foot |
+| 210401 | http://w3id.org/rdfbones/core#EntireBoneOrgan_fma45098 | Entire sesamoid bone of left foot |
+| 210402 | http://w3id.org/rdfbones/core#EntireBoneOrgan_fma45097 | Entire sesamoid bone of right foot |
